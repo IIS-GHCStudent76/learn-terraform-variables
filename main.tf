@@ -1,3 +1,4 @@
+# Lab test: Verify HCP Terraform speculative planning
 terraform {
   /*
     cloud {
